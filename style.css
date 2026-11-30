@@ -303,7 +303,7 @@ a.link:hover { border-bottom-color: var(--accent); }
 }
 
 /* ---------- contact ---------- */
-.contact-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.contact-grid { display: grid; gap: 12px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .contact-card {
   background: var(--panel);
   border: 1px solid var(--line);
@@ -342,6 +342,7 @@ footer a:hover { color: var(--accent); border-bottom-color: var(--accent); }
 /* ---------- responsive ---------- */
 @media (max-width: 760px) {
   body { font-size: 16.5px; }
+  .contact-grid { grid-template-columns: 1fr; }
   .wrap { padding: 0 20px; }
   .topbar nav { gap: 14px; }
   .topbar nav a:not(.lang-switch) { display: none; }
